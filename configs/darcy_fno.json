@@ -1,0 +1,27 @@
+{
+  "name": "darcy_fno",
+  "pde": "darcy",
+  "model": "fno",
+  "data": "data/darcy.npz",
+  "n_train": 1000,
+  "n_test": 200,
+  "train_stride": 2,
+  "eval_strides": [
+    4,
+    2,
+    1
+  ],
+  "epochs": 100,
+  "batch_size": 20,
+  "lr": 0.002,
+  "weight_decay": 0.0001,
+  "eval_every": 10,
+  "seed": 0,
+  "model_kwargs": {
+    "modes1": 12,
+    "modes2": 12,
+    "width": 32,
+    "num_layers": 4,
+    "padding_fraction": 0.1
+  }
+}

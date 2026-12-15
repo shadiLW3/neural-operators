@@ -1,0 +1,10 @@
+{
+  "name": "burgers_unet",
+  "num_samples": 50,
+  "solver_resolution": 1024,
+  "solver_ms_per_sample": 52.503150670008836,
+  "model_ms_per_sample_batched_train_res": 1.4635865399941395,
+  "model_ms_per_sample_batched_full_res": 6.655561360003048,
+  "model_ms_single_full_res": 7.231819000480755,
+  "num_threads": 1
+}

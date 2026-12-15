@@ -1,0 +1,10 @@
+{
+  "name": "burgers_fno",
+  "num_samples": 50,
+  "solver_resolution": 1024,
+  "solver_ms_per_sample": 51.882225680001284,
+  "model_ms_per_sample_batched_train_res": 0.23644733999390155,
+  "model_ms_per_sample_batched_full_res": 1.4358086400170578,
+  "model_ms_single_full_res": 4.446984999958659,
+  "num_threads": 4
+}

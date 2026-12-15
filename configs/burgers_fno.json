@@ -1,0 +1,26 @@
+{
+  "name": "burgers_fno",
+  "pde": "burgers",
+  "model": "fno",
+  "data": "data/burgers.npz",
+  "n_train": 1000,
+  "n_test": 200,
+  "train_stride": 4,
+  "eval_strides": [
+    8,
+    4,
+    2,
+    1
+  ],
+  "epochs": 200,
+  "batch_size": 20,
+  "lr": 0.002,
+  "weight_decay": 0.0001,
+  "eval_every": 25,
+  "seed": 0,
+  "model_kwargs": {
+    "modes": 16,
+    "width": 64,
+    "num_layers": 4
+  }
+}

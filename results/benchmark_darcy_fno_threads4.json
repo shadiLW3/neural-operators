@@ -1,0 +1,10 @@
+{
+  "name": "darcy_fno",
+  "num_samples": 50,
+  "solver_resolution": 85,
+  "solver_ms_per_sample": 19.330470330005483,
+  "model_ms_per_sample_batched_train_res": 3.5505048599952715,
+  "model_ms_per_sample_batched_full_res": 15.962586799996643,
+  "model_ms_single_full_res": 10.704113999963738,
+  "num_threads": 4
+}

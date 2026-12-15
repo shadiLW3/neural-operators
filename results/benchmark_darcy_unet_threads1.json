@@ -1,0 +1,10 @@
+{
+  "name": "darcy_unet",
+  "num_samples": 50,
+  "solver_resolution": 85,
+  "solver_ms_per_sample": 19.79087855999751,
+  "model_ms_per_sample_batched_train_res": 6.08141456001249,
+  "model_ms_per_sample_batched_full_res": 30.19236391999584,
+  "model_ms_single_full_res": 31.17341400047735,
+  "num_threads": 1
+}
