@@ -1,0 +1,38 @@
+{
+  "name": "burgers_fno",
+  "pde": "burgers",
+  "model": "fno",
+  "seed": 1,
+  "parameters": 549569,
+  "train_resolution": 256,
+  "train_seconds": 564.3152902689999,
+  "final_train_rel_l2": 0.0011283162655308843,
+  "test": [
+    {
+      "resolution": 128,
+      "rel_l2_mean": 0.002122540958225727,
+      "rel_l2_median": 0.0016611788887530565,
+      "rel_l2_p95": 0.004990310408174992
+    },
+    {
+      "resolution": 256,
+      "rel_l2_mean": 0.0020965654402971268,
+      "rel_l2_median": 0.0016219450626522303,
+      "rel_l2_p95": 0.005093016196042299
+    },
+    {
+      "resolution": 512,
+      "rel_l2_mean": 0.002095023402944207,
+      "rel_l2_median": 0.0016255726804956794,
+      "rel_l2_p95": 0.005094279069453478
+    },
+    {
+      "resolution": 1024,
+      "rel_l2_mean": 0.002095227362588048,
+      "rel_l2_median": 0.0016217631055042148,
+      "rel_l2_p95": 0.005103624891489744
+    }
+  ],
+  "torch_version": "2.15.0+cu132",
+  "num_threads": 1
+}

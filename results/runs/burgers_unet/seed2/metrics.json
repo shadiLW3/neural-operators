@@ -1,0 +1,38 @@
+{
+  "name": "burgers_unet",
+  "pde": "burgers",
+  "model": "unet",
+  "seed": 2,
+  "parameters": 652641,
+  "train_resolution": 256,
+  "train_seconds": 1081.2956768609997,
+  "final_train_rel_l2": 0.007168777612969279,
+  "test": [
+    {
+      "resolution": 128,
+      "rel_l2_mean": 0.27446863055229187,
+      "rel_l2_median": 0.24186423420906067,
+      "rel_l2_p95": 0.5100763440132141
+    },
+    {
+      "resolution": 256,
+      "rel_l2_mean": 0.021911486983299255,
+      "rel_l2_median": 0.010710189118981361,
+      "rel_l2_p95": 0.07038935273885727
+    },
+    {
+      "resolution": 512,
+      "rel_l2_mean": 0.19841761887073517,
+      "rel_l2_median": 0.12850916385650635,
+      "rel_l2_p95": 0.5883842706680298
+    },
+    {
+      "resolution": 1024,
+      "rel_l2_mean": 0.3007299304008484,
+      "rel_l2_median": 0.2091270089149475,
+      "rel_l2_p95": 0.7962949872016907
+    }
+  ],
+  "torch_version": "2.15.0+cu132",
+  "num_threads": 1
+}

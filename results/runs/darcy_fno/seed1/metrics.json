@@ -1,0 +1,32 @@
+{
+  "name": "darcy_fno",
+  "pde": "darcy",
+  "model": "fno",
+  "seed": 1,
+  "parameters": 2368001,
+  "train_resolution": 43,
+  "train_seconds": 1623.269334142,
+  "final_train_rel_l2": 0.004193922844715417,
+  "test": [
+    {
+      "resolution": 22,
+      "rel_l2_mean": 0.09821811318397522,
+      "rel_l2_median": 0.0969979465007782,
+      "rel_l2_p95": 0.12077638506889343
+    },
+    {
+      "resolution": 43,
+      "rel_l2_mean": 0.012051114812493324,
+      "rel_l2_median": 0.011371925473213196,
+      "rel_l2_p95": 0.020594721660017967
+    },
+    {
+      "resolution": 85,
+      "rel_l2_mean": 0.02538987249135971,
+      "rel_l2_median": 0.025215469300746918,
+      "rel_l2_p95": 0.032208263874053955
+    }
+  ],
+  "torch_version": "2.15.0+cu132",
+  "num_threads": 1
+}

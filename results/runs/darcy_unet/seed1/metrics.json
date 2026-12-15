@@ -1,0 +1,32 @@
+{
+  "name": "darcy_unet",
+  "pde": "darcy",
+  "model": "unet",
+  "seed": 1,
+  "parameters": 1097665,
+  "train_resolution": 43,
+  "train_seconds": 2023.2334920770002,
+  "final_train_rel_l2": 0.005596532709896565,
+  "test": [
+    {
+      "resolution": 22,
+      "rel_l2_mean": 0.22398251295089722,
+      "rel_l2_median": 0.22547435760498047,
+      "rel_l2_p95": 0.2546187937259674
+    },
+    {
+      "resolution": 43,
+      "rel_l2_mean": 0.008557737804949284,
+      "rel_l2_median": 0.008215663954615593,
+      "rel_l2_p95": 0.014023523777723312
+    },
+    {
+      "resolution": 85,
+      "rel_l2_mean": 0.2651067078113556,
+      "rel_l2_median": 0.26295310258865356,
+      "rel_l2_p95": 0.31993821263313293
+    }
+  ],
+  "torch_version": "2.15.0+cu132",
+  "num_threads": 1
+}
